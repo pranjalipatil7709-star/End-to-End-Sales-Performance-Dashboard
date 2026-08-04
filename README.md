@@ -104,6 +104,9 @@ End-to-End-Sales-Performance-Dashboard/
 ├── LICENSE
 └── .gitignore
 
+Power BI Dashboard: Download the .pbix file and open it using Power BI Desktop.
+Dataset: Raw and cleaned CSV files are provided for analysis.
+
 ## 🚀 Business Impact
 This dashboard enables stakeholders to:
 - Monitor overall sales performance.
@@ -111,6 +114,9 @@ This dashboard enables stakeholders to:
 - Optimize discount strategies.
 - Improve customer segmentation.
 - Support data-driven business decisions.
+  
+** Power BI Dashboard: Download the .pbix file and open it using Power BI Desktop.
+** Dataset: Raw and cleaned CSV files are provided for analysis.
 
 ## 👩‍💻 Author
 **Pranjali Ugale**
